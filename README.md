@@ -1,3 +1,5 @@
+
+
 # LaVy: Vietnamese Multimodal Large Language Model
 
 *Pioneering in Vietnamese MLLMs*
@@ -60,7 +62,7 @@ Bức tranh này được vẽ bởi Leonardo da Vinci, một họa sĩ nổi ti
 
 1. Prepare
    
-   Set up data & configuration in files in ./scripts, for more information [LlaVA](https://github.com/haotian-liu/LLaVA)
+   Set up data & configuration in files in ./training_scripts, for more information [LlaVA](https://github.com/haotian-liu/LLaVA)
 
 3. Start training
    ```
